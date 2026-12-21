@@ -1,10 +1,26 @@
-# Awesome-Employee-Wellness-EAP
+![Awesome-Employee-Wellness-EAP Banner](assets/banner.svg)
 
-Top Employee Wellness & Employee Assistance Programs (EAP) — **SaaS/Hosted Platforms** and **Open-Source** alternatives. 🌟 Star if you like it! 🌟
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Wellness-EAP/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Wellness-EAP?style=flat-square&color=gold" alt="Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Wellness-EAP/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🧠 Awesome Employee Wellness & EAP
+
+A curated, SEO-friendly directory of **Employee Wellness Platforms**, **Employee Assistance Programs (EAP)**, **Workplace Mental Health Solutions**, and their **Open-Source** equivalents. Whether you are an HR leader, CTO, or People Ops team evaluating enterprise SaaS vendors or self-hosted open-source tools, this list compares pricing, free-tier/trial limits, and market scale. 🌟
 
 ---
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global **Employee Assistance Program (EAP)** market is estimated at **$7.8B–$8.6B in 2026** (growing at ~5.8%–6% CAGR), within a broader **Corporate Wellness** market valued at **$56.7B–$70.2B**. The sector is **structurally fragmented** at the regional and point-solution level, yet **heavily concentrated** at the enterprise tier—dominated by major incumbents (e.g., ComPsych, Optum, ADP, Magellan) and well-funded digital mental health unicorns (e.g., Lyra Health, Spring Health) amid active M&A consolidation.
+
+---
+
+## 🏢 SaaS / Hosted Platforms
 
 *Sorted descending by Company Size (Revenue / Valuation).*
 
@@ -23,10 +39,33 @@ Top Employee Wellness & Employee Assistance Programs (EAP) — **SaaS/Hosted Pla
 
 ---
 
-## Open-Source
+## 🔓 Open-Source
 
-- **[OpenEMR](https://github.com/openemr/openemr)** — Open-source electronic health records and medical practice management application suitable for clinical/EAP care delivery.
-- **[LibreHealth EHR](https://gitlab.com/librehealth/ehr/lh-ehr)** — Open-source healthcare IT and electronic health record system for clinics and behavioral health teams.
-- **[Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)** — Self-hosted, HIPAA/GDPR-ready team communication platform that can power secure employee support and peer-counseling channels.
-- **[Odoo HR](https://github.com/odoo/odoo)** — Open-source ERP/HR suite with employee self-service, leave/wellness tracking, and internal support ticketing.
-- **[Horilla](https://github.com/horilla-opensource/horilla)** — Free, open-source HRMS covering employee onboarding, attendance, leave management, and employee engagement.
+*Sorted descending by GitHub Stars.*
+
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) — Open-source ERP & HR suite with employee self-service, leave/wellness tracking, and internal support ticketing.
+- **[Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)** [![GitHub stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white)](https://github.com/RocketChat/Rocket.Chat/stargazers) — Self-hosted, HIPAA/GDPR-ready team communication platform for secure employee support and peer-counseling channels.
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers) — Open-source ERP with comprehensive HR, healthcare, and employee wellness/leave management modules.
+- **[Mattermost](https://github.com/mattermost/mattermost)** [![GitHub stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers) — Open-source, self-hosted collaboration platform suitable for private, compliant internal support & wellness channels.
+- **[Zulip](https://github.com/zulip/zulip)** [![GitHub stars](https://img.shields.io/github/stars/zulip/zulip?style=social&color=white)](https://github.com/zulip/zulip/stargazers) — Open-source threaded team chat ideal for organized asynchronous employee support groups and HR helpdesks.
+- **[HospitalRun](https://github.com/HospitalRun/hospitalrun-frontend)** [![GitHub stars](https://img.shields.io/github/stars/HospitalRun/hospitalrun-frontend?style=social&color=white)](https://github.com/HospitalRun/hospitalrun-frontend/stargazers) — Open-source hospital and clinical management system adaptable for onsite/corporate health clinics.
+- **[OpenEMR](https://github.com/openemr/openemr)** [![GitHub stars](https://img.shields.io/github/stars/openemr/openemr?style=social&color=white)](https://github.com/openemr/openemr/stargazers) — Open-source electronic health records and medical practice management application for clinical/EAP care delivery.
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers) — Free, open-source HRMS covering employee onboarding, attendance, leave management, and employee engagement.
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) — Open-source human resource management system supporting leave tracking, employee self-service, and HR workflows.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Employee-Wellness-EAP&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Employee-Wellness-EAP&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for visiting **Awesome-Employee-Wellness-EAP**! 🙏 If you found this resource helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** and contribute new open-source or SaaS wellness tools
+- 📢 **Share** it with your HR, People Ops, and engineering communities
+- ☕ **Buy me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
